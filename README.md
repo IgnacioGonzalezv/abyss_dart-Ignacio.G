@@ -1,2 +1,2 @@
-# abyss_dart-Ignacio.G
-Evaluacion1 de Paradicma de Programacion III (Igncio Gonzalez, 31.390.532)
+A sample command-line application with an entrypoint in `bin/`, library code
+in `lib/`, and example unit test in `test/`.
